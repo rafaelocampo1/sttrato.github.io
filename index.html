@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sttrato | Tienda Online</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #1a1a1a;
+        }
+
+        header {
+            background-color: #0b1f3a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0b1f3a;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .producto {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .producto img {
+            width: 100%;
+            max-height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .producto h3 {
+            margin: 15px 0 5px;
+        }
+
+        .precio {
+            font-size: 20px;
+            font-weight: bold;
+            color: #0b1f3a;
+            margin-bottom: 15px;
+        }
+
+        .producto button {
+            background-color: #0b1f3a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #0b1f3a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>STTRATO</h1>
+    <p>Elegancia moderna · Minimalismo · Estilo</p>
+</header>
+
+<section>
+    <h2>Nuestra Colección</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Polo Ralph Lauren">
+            <h3>Polo Ralph Lauren</h3>
+            <p class="precio">$50</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c" alt="Polo Ralph Lauren">
+            <h3>Polo Ralph Lauren</h3>
+            <p class="precio">$50</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="Camiseta Polo">
+            <h3>Camiseta Polo</h3>
+            <p class="precio">$30</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155223f1d1" alt="Camiseta Polo">
+            <h3>Camiseta Polo</h3>
+            <p class="precio">$30</p>
+            <button>Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 STTRATO · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
